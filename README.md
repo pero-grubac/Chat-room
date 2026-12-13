@@ -21,6 +21,16 @@
 
 ---
 
+## 🌐 Live demo
+
+**[chat-room-web.onrender.com](https://chat-room-web.onrender.com)**
+
+- One click signs you in as a **User**, **Moderator** or **Admin**. The sign-in code arrives in a demo inbox on the same page, so the two-factor step works without real email.
+- Every visitor gets a sandbox: what you do is visible only to you and cleared every 6 hours.
+- It runs on free hosting that sleeps when idle, so the first load can take up to two minutes.
+
+---
+
 ## 📌 What it does
 
 **Chat Room** is an internet forum where registered users discuss topics in rooms (Science, Culture, Sports and Music by default). It was built for the project assignment of the Internet Security course (Sigurnost na internetu) at ETF Banja Luka.
@@ -175,7 +185,7 @@ Every failure is an [RFC 7807](https://www.rfc-editor.org/rfc/rfc7807) problem r
 | Delivery | Docker, Docker Compose, GitHub Actions |
 | Tests | JUnit 5, Mockito, MockMvc, H2, Vitest, React Testing Library |
 
-**Tests:** 219 backend tests (unit tests and a full-context integration suite covering the permission matrix, sessions, 2FA, the WAF and the SIEM) and 86 frontend tests, plus an end-to-end smoke test that starts the whole stack in Docker, signs in through Nginx with the full two-factor flow and checks every TLS hop against the CA. CI lints, tests and builds every change.
+**Tests:** 801 backend tests (unit tests and full-context integration suites covering the permission matrix, sessions, 2FA, the WAF, the SIEM, and the live demo's role matrix, sandboxes, text rules and limits) and 112 frontend tests, plus an end-to-end smoke test that starts the whole stack in Docker, signs in through Nginx with the full two-factor flow and checks every TLS hop against the CA. CI lints, tests and builds every change.
 
 ---
 
